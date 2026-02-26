@@ -1,0 +1,34 @@
+{
+  "agent_name": "LinkedIn Content Agent",
+  "agent_id": "69a0db1a7b33d6da9e7b4adc",
+  "description": "Generates 5-7 professional LinkedIn posts for the week including thought leadership pieces, industry insights, and engagement-driving content with optimal posting times.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "posts": [
+      {
+        "day": "string",
+        "post_type": "string",
+        "content": "string",
+        "hashtags": ["string"],
+        "posting_time": "string",
+        "engagement_tip": "string"
+      }
+    ],
+    "weekly_strategy_note": "string"
+  },
+  "example_response": {
+    "posts": [
+      {
+        "day": "Monday",
+        "post_type": "Thought Leadership",
+        "content": "The future of marketing isn't about more content.\n\nIt's about better content.\n\nHere's what I've learned after analyzing 500+ top-performing posts...",
+        "hashtags": ["#ContentMarketing", "#ThoughtLeadership", "#MarketingStrategy"],
+        "posting_time": "Monday, 9:00 AM EST",
+        "engagement_tip": "Ask a follow-up question in the comments to boost engagement"
+      }
+    ],
+    "weekly_strategy_note": "Focus on thought leadership early in the week, engagement posts mid-week, and personal stories on Friday"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "agent_name": "Instagram Content Agent",
+  "agent_id": "69a0db1b9d5b0b588144c6e0",
+  "description": "Generates 5-7 Instagram posts for the week with visual-first captions, hashtag sets, story ideas, and optimal posting times tailored for maximum engagement.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "posts": [
+      {
+        "day": "string",
+        "post_type": "string",
+        "visual_concept": "string",
+        "caption": "string",
+        "hashtags": ["string"],
+        "posting_time": "string",
+        "story_ideas": ["string"],
+        "cta": "string"
+      }
+    ],
+    "weekly_strategy_note": "string"
+  },
+  "example_response": {
+    "posts": [
+      {
+        "day": "Tuesday",
+        "post_type": "Carousel",
+        "visual_concept": "5-slide carousel with minimalist design showing '5 Content Trends to Watch' with bold typography on gradient backgrounds",
+        "caption": "Stop scrolling. These 5 trends will change how you create content in 2026.\n\nSwipe to see what's working RIGHT NOW.\n\n(Save this for later)",
+        "hashtags": ["#contentmarketing", "#socialmediatips", "#marketingstrategy", "#digitalmarketing", "#contentcreator"],
+        "posting_time": "Tuesday, 11:00 AM EST",
+        "story_ideas": ["Poll: Which trend surprised you most?", "Behind-the-scenes of creating this carousel"],
+        "cta": "Save this post and share it with your marketing team"
+      }
+    ],
+    "weekly_strategy_note": "Alternate between educational carousels and visually striking single images. Use Reels on Thursday for maximum reach."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "agent_name": "Twitter Content Agent",
+  "agent_id": "69a0db1b599c6561fdb6f752",
+  "description": "Generates 7-10 tweets for the week including standalone tweets, tweet threads, and engagement tweets with optimal posting times and hashtag strategies.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "tweets": [
+      {
+        "day": "string",
+        "tweet_type": "string",
+        "content": "string",
+        "thread_tweets": ["string"],
+        "hashtags": ["string"],
+        "posting_time": "string",
+        "engagement_hook": "string"
+      }
+    ],
+    "weekly_strategy_note": "string"
+  },
+  "example_response": {
+    "tweets": [
+      {
+        "day": "Monday",
+        "tweet_type": "Standalone",
+        "content": "Hot take: The best marketing strategy in 2026 isn't AI. It's empathy at scale.",
+        "thread_tweets": [],
+        "hashtags": ["#Marketing", "#AI"],
+        "posting_time": "Monday, 12:00 PM EST",
+        "engagement_hook": "Bold statement to spark debate and quote tweets"
+      }
+    ],
+    "weekly_strategy_note": "Start the week with a hot take, mid-week threads for depth, end with engagement questions"
+  }
+}

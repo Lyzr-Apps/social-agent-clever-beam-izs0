@@ -1,0 +1,105 @@
+{
+  "app_name": "Social Content Studio",
+  "architecture": "manager-subagent",
+  "agents": {
+    "trend_research_agent": {
+      "agent_id": "69a0db1ad11bf64d49c0542e",
+      "name": "Trend Research Agent",
+      "role": "sub-agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2,
+      "top_p": 1,
+      "capabilities": ["web_search"],
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "response_schema_file": "response_schemas/trend_research_agent_response.json"
+    },
+    "linkedin_content_agent": {
+      "agent_id": "69a0db1a7b33d6da9e7b4adc",
+      "name": "LinkedIn Content Agent",
+      "role": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 1,
+      "capabilities": [],
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "response_schema_file": "response_schemas/linkedin_content_agent_response.json"
+    },
+    "twitter_content_agent": {
+      "agent_id": "69a0db1b599c6561fdb6f752",
+      "name": "Twitter Content Agent",
+      "role": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 1,
+      "capabilities": [],
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "response_schema_file": "response_schemas/twitter_content_agent_response.json"
+    },
+    "instagram_content_agent": {
+      "agent_id": "69a0db1b9d5b0b588144c6e0",
+      "name": "Instagram Content Agent",
+      "role": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 1,
+      "capabilities": [],
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "response_schema_file": "response_schemas/instagram_content_agent_response.json"
+    },
+    "content_orchestrator_manager": {
+      "agent_id": "69a0db429d5b0b588144c6e4",
+      "name": "Content Orchestrator Manager",
+      "role": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "capabilities": [],
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "managed_agents": [
+        "69a0db1ad11bf64d49c0542e",
+        "69a0db1a7b33d6da9e7b4adc",
+        "69a0db1b599c6561fdb6f752",
+        "69a0db1b9d5b0b588144c6e0"
+      ],
+      "response_schema_file": "response_schemas/content_orchestrator_manager_response.json"
+    }
+  },
+  "primary_agent_id": "69a0db429d5b0b588144c6e4",
+  "workflow": {
+    "nodes": [
+      {"id": "input_node", "type": "Input", "label": "User Brief", "nodeCategory": "input"},
+      {"id": "manager_agent", "type": "Agent", "label": "Content Orchestrator Manager", "nodeCategory": "agent"},
+      {"id": "trend_agent", "type": "Agent", "label": "Trend Research Agent", "nodeCategory": "agent"},
+      {"id": "linkedin_agent", "type": "Agent", "label": "LinkedIn Content Agent", "nodeCategory": "agent"},
+      {"id": "twitter_agent", "type": "Agent", "label": "Twitter Content Agent", "nodeCategory": "agent"},
+      {"id": "instagram_agent", "type": "Agent", "label": "Instagram Content Agent", "nodeCategory": "agent"},
+      {"id": "output_node", "type": "Output", "label": "Weekly Content Calendar", "nodeCategory": "end"}
+    ],
+    "edges": [
+      {"source": "input_node", "target": "manager_agent"},
+      {"source": "manager_agent", "target": "trend_agent"},
+      {"source": "manager_agent", "target": "linkedin_agent"},
+      {"source": "manager_agent", "target": "twitter_agent"},
+      {"source": "manager_agent", "target": "instagram_agent"},
+      {"source": "trend_agent", "target": "output_node"},
+      {"source": "linkedin_agent", "target": "output_node"},
+      {"source": "twitter_agent", "target": "output_node"},
+      {"source": "instagram_agent", "target": "output_node"}
+    ]
+  }
+}

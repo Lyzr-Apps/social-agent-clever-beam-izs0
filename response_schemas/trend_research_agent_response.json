@@ -1,0 +1,40 @@
+{
+  "agent_name": "Trend Research Agent",
+  "agent_id": "69a0db1ad11bf64d49c0542e",
+  "description": "Searches the web for current industry trends, viral topics, trending hashtags, and timely news hooks relevant to the user's specified themes and industry.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "key_trends": [
+      {
+        "trend_title": "string",
+        "description": "string",
+        "relevance_score": "string"
+      }
+    ],
+    "trending_hashtags": {
+      "linkedin": ["string"],
+      "twitter": ["string"],
+      "instagram": ["string"]
+    },
+    "timely_hooks": ["string"],
+    "content_angles": ["string"]
+  },
+  "example_response": {
+    "key_trends": [
+      {
+        "trend_title": "AI-Powered Content Creation",
+        "description": "Brands are increasingly using AI tools to scale content production while maintaining authenticity",
+        "relevance_score": "High"
+      }
+    ],
+    "trending_hashtags": {
+      "linkedin": ["#AIinMarketing", "#ThoughtLeadership", "#FutureOfWork"],
+      "twitter": ["#MarketingTrends", "#ContentStrategy", "#AI"],
+      "instagram": ["#socialmediamarketing", "#contentcreator", "#digitalmarketing"]
+    },
+    "timely_hooks": ["Recent study shows 73% of marketers now use AI tools daily"],
+    "content_angles": ["Compare traditional vs AI-assisted content workflows"]
+  }
+}

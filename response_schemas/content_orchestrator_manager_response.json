@@ -1,0 +1,182 @@
+{
+  "agent_name": "Content Orchestrator Manager",
+  "agent_id": "69a0db429d5b0b588144c6e4",
+  "description": "Coordinates weekly content generation across all sub-agents. Routes the user's brief (themes, goals, tone) to the research agent and all platform writers, then aggregates results into a unified weekly content calendar with posting schedule.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "weekly_overview": {
+      "themes_covered": [
+        "string"
+      ],
+      "strategic_summary": "string",
+      "brand_voice_notes": "string"
+    },
+    "trend_insights": {
+      "key_trends": [
+        {
+          "trend_title": "string",
+          "description": "string",
+          "relevance_score": "string"
+        }
+      ],
+      "trending_hashtags": {
+        "linkedin": [
+          "string"
+        ],
+        "twitter": [
+          "string"
+        ],
+        "instagram": [
+          "string"
+        ]
+      },
+      "timely_hooks": [
+        "string"
+      ],
+      "content_angles": [
+        "string"
+      ]
+    },
+    "linkedin_content": {
+      "posts": [
+        {
+          "day": "string",
+          "post_type": "string",
+          "content": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "engagement_tip": "string"
+        }
+      ],
+      "weekly_strategy_note": "string"
+    },
+    "twitter_content": {
+      "tweets": [
+        {
+          "day": "string",
+          "tweet_type": "string",
+          "content": "string",
+          "thread_tweets": [
+            "string"
+          ],
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "engagement_hook": "string"
+        }
+      ],
+      "weekly_strategy_note": "string"
+    },
+    "instagram_content": {
+      "posts": [
+        {
+          "day": "string",
+          "post_type": "string",
+          "visual_concept": "string",
+          "caption": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "story_ideas": [
+            "string"
+          ],
+          "cta": "string"
+        }
+      ],
+      "weekly_strategy_note": "string"
+    }
+  },
+  "example_response": {
+    "weekly_overview": {
+      "themes_covered": [
+        "sample string"
+      ],
+      "strategic_summary": "sample string",
+      "brand_voice_notes": "sample string"
+    },
+    "trend_insights": {
+      "key_trends": [
+        {
+          "trend_title": "sample string",
+          "description": "sample string",
+          "relevance_score": "sample string"
+        }
+      ],
+      "trending_hashtags": {
+        "linkedin": [
+          "sample string"
+        ],
+        "twitter": [
+          "sample string"
+        ],
+        "instagram": [
+          "sample string"
+        ]
+      },
+      "timely_hooks": [
+        "sample string"
+      ],
+      "content_angles": [
+        "sample string"
+      ]
+    },
+    "linkedin_content": {
+      "posts": [
+        {
+          "day": "sample string",
+          "post_type": "sample string",
+          "content": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "engagement_tip": "sample string"
+        }
+      ],
+      "weekly_strategy_note": "sample string"
+    },
+    "twitter_content": {
+      "tweets": [
+        {
+          "day": "sample string",
+          "tweet_type": "sample string",
+          "content": "sample string",
+          "thread_tweets": [
+            "sample string"
+          ],
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "engagement_hook": "sample string"
+        }
+      ],
+      "weekly_strategy_note": "sample string"
+    },
+    "instagram_content": {
+      "posts": [
+        {
+          "day": "sample string",
+          "post_type": "sample string",
+          "visual_concept": "sample string",
+          "caption": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "story_ideas": [
+            "sample string"
+          ],
+          "cta": "sample string"
+        }
+      ],
+      "weekly_strategy_note": "sample string"
+    }
+  }
+}
